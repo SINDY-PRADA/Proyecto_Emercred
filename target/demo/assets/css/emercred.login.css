@@ -1,0 +1,341 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --primary: #1769D2;
+    --primary-dark: #1054AD;
+    --navy: #102B4E;
+    --text: #26364A;
+    --muted: #7D8999;
+    --border: #E1E7EF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    background: #F3F7FC;
+    color: var(--text);
+}
+
+/* FONDO PRINCIPAL */
+
+.login-page {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 20px;
+
+    background:
+        radial-gradient(ellipse at 10% 15%, rgba(23, 105, 210, 0.13), transparent 35%),
+        radial-gradient(ellipse at 90% 85%, rgba(73, 145, 220, 0.12), transparent 35%),
+        linear-gradient(135deg, #F8FAFD 0%, #EAF1FA 50%, #F5F8FC 100%);
+}
+
+/* TARJETA PRINCIPAL */
+
+.login-card {
+    width: 100%;
+    max-width: 440px;
+    padding: 45px 42px 35px;
+    background: #FFFFFF;
+    border: 1px solid rgba(220, 230, 242, 0.8);
+    border-radius: 20px;
+    box-shadow:
+        0 25px 70px rgba(28, 60, 100, 0.10),
+        0 5px 15px rgba(28, 60, 100, 0.04);
+}
+
+/* LOGO */
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 10px;
+    color: var(--navy);
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.brand-logo img {
+    width: 300px;
+    height: 135px;
+    object-fit: contain;
+    display: block;
+}
+
+.logo-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--primary);
+    color: #FFFFFF;
+    border-radius: 12px;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+/* ENCABEZADO */
+
+.form-heading {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 32px;
+}
+
+.form-heading h1 {
+    color: var(--navy);
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.7px;
+    margin-bottom: 10px;
+}
+
+.form-heading p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* FORMULARIO */
+
+.form-group {
+    margin-bottom: 23px;
+}
+
+.form-group label {
+    display: block;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.input-wrapper {
+    width: 100%;
+    height: 53px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: #FFFFFF;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input-wrapper:focus-within {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(23, 105, 210, 0.09);
+}
+
+.input-wrapper svg {
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+    fill: none;
+    stroke: #8A98AA;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.input-wrapper input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.input-wrapper input::placeholder {
+    color: #A7B0BD;
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper input {
+    padding-right: 60px;
+}
+
+.toggle-password {
+    flex-shrink: 0;
+    border: none;
+    background: transparent;
+    color: var(--primary);
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.toggle-password:hover {
+    color: var(--primary-dark);
+}
+
+/* RECUPERAR CONTRASEÑA */
+
+.forgot-password {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 12px;
+}
+
+.forgot-password a {
+    color: var(--primary);
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.forgot-password a:hover {
+    color: var(--primary-dark);
+    text-decoration: underline;
+}
+
+/* BOTÓN */
+
+.login-button {
+    width: 100%;
+    height: 53px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #1769D2, #1054AD);
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 7px 18px rgba(23, 105, 210, 0.20);
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+.login-button:hover {
+    background: linear-gradient(135deg, #1054AD, #0C438E);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(23, 105, 210, 0.25);
+}
+
+.login-button span {
+    font-size: 19px;
+    font-weight: 400;
+}
+
+/* MENSAJES */
+
+.error-message {
+    padding: 12px 14px;
+    margin-bottom: 22px;
+    border: 1px solid #F3C9C9;
+    border-radius: 8px;
+    background: #FFF3F2;
+    color: #B42318;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* SEGURIDAD */
+
+.security-note {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    margin-top: 28px;
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.security-note svg {
+    width: 19px;
+    height: 19px;
+    fill: none;
+    stroke: #2873C9;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+}
+
+/* COPYRIGHT */
+
+.copyright {
+    margin-top: 35px;
+    text-align: center;
+    color: #A4AEBB;
+    font-size: 10px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 480px) {
+
+    .login-page {
+        padding: 20px 15px;
+    }
+
+    .login-card {
+        padding: 36px 24px 28px;
+        border-radius: 16px;
+    }
+
+    .brand-logo {
+        margin-bottom: 10px;
+    }
+
+    .brand-logo img {
+        width: 260px;
+        height: 120px;
+    }
+
+    .form-heading h1 {
+        font-size: 26px;
+    }
+
+    .copyright {
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 350px) {
+
+    .login-card {
+        padding: 30px 18px 25px;
+    }
+
+    .brand-logo {
+        font-size: 19px;
+    }
+
+    .brand-logo img {
+        width: 230px;
+        height: 105px;
+    }
+
+    .input-wrapper {
+        gap: 8px;
+        padding: 0 10px;
+    }
+}
